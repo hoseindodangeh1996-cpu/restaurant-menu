@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Reception</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="login" class="login" hidden>
+    <h1 style="margin-bottom:6px">Reception</h1>
+    <p class="muted">Enter the reception PIN.</p>
+    <form id="login-form" autocomplete="off">
+      <input id="pin" type="password" inputmode="numeric" autocomplete="off" required aria-label="PIN">
+      <button class="primary wide" type="submit">Open dashboard</button>
+      <p class="error-text" id="login-error"></p>
+    </form>
+  </div>
+
+  <div id="app" class="rc-wrap" hidden>
+    <header class="rc-head">
+      <div>
+        <h1 id="rc-title">Reception</h1>
+        <span class="muted" id="rc-updated"></span>
+      </div>
+      <div class="btn-row">
+        <button type="button" id="rc-print">Print QR sheet</button>
+        <button type="button" id="rc-logout">Sign out</button>
+      </div>
+    </header>
+
+    <nav class="rc-tabs" aria-label="Dashboard sections">
+      <button type="button" class="tab active" data-view="tables">Tables</button>
+      <button type="button" class="tab" data-view="menu">Menu &amp; availability</button>
+      <button type="button" class="tab" data-view="log">Activity log</button>
+    </nav>
+
+    <section id="view-tables">
+      <div class="table-grid" id="table-grid"></div>
+      <div class="panel" id="table-detail" hidden></div>
+    </section>
+
+    <section id="view-menu" hidden>
+      <div class="panel" id="menu-admin"></div>
+    </section>
+
+    <section id="view-log" hidden>
+      <div class="panel" id="log-panel"></div>
+    </section>
+  </div>
+
+  <script src="js/reception.js"></script>
+</body>
+</html>

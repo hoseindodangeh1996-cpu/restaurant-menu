@@ -1,0 +1,20 @@
+{
+  "name": "restaurant-menu",
+  "version": "1.0.0",
+  "description": "Digital menu and table ordering for a 10-table restaurant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/api.test.js",
+    "qr": "node scripts/make-qr.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "qrcode": "^1.5.4"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20.12"
+  }
+}
